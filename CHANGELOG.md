@@ -22,3 +22,8 @@ are not recorded here. Entries accrue from 2026-09-19 forward (RT #1484).
   maintained. This also replaces the stale Zabbix phase with Nagios. The retired `MCP_ARCHITECTURE.md` is gone; Nagios is the MCP port
   registry (next port from `check_tcp_*` in `crunchtools/nagios-agent`
   `deploy/nagios-agent/nrpe-host.cfg`).
+
+### Fixed
+
+- `.sdlc/bin/sdlc` is sdlc's current bootstrap again: cosign comes from Red Hat's hardened image on registry.access.redhat.com, never ghcr.io (a2130).
+
